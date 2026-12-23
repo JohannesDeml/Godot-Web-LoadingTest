@@ -29,7 +29,9 @@
 
 Version | Size | Link
 --- | --- | ---
-4.6.2 | 6.33 MB | https://deml.io/experiments/godot-webgl/4.6.2-webgl2
+4.8.0 | 6.49 MB | https://deml.io/experiments/godot-webgl/4.8.0-webgl2
+4.7.2 | 6.14 MB | https://deml.io/experiments/godot-webgl/4.7.2-webgl2
+4.6.3 | 6.33 MB | https://deml.io/experiments/godot-webgl/4.6.3-webgl2
 4.5.2 | 6.22 MB | https://deml.io/experiments/godot-webgl/4.5.2-webgl2
 4.4.1 | 6.14 MB | https://deml.io/experiments/godot-webgl/4.4.1-webgl2
 4.3.0 | 5.34 MB | https://deml.io/experiments/godot-webgl/4.3.0-webgl2
@@ -38,7 +40,9 @@ Version | Size | Link
 
 Version | Size | Link
 --- | --- | ---
-4.6.2 | 6.69 MB | https://deml.io/experiments/godot-webgl/4.6.2-webgl2-debug
+4.8.0 | 6.64 MB | https://deml.io/experiments/godot-webgl/4.8.0-webgl2-debug
+4.7.2 | 6.71 MB | https://deml.io/experiments/godot-webgl/4.7.2-webgl2-debug
+4.6.3 | 6.69 MB | https://deml.io/experiments/godot-webgl/4.6.3-webgl2-debug
 4.5.2 | 6.58 MB | https://deml.io/experiments/godot-webgl/4.5.2-webgl2-debug
 4.4.1 | 6.71 MB | https://deml.io/experiments/godot-webgl/4.4.1-webgl2-debug
 4.3.0 | 5.77 MB | https://deml.io/experiments/godot-webgl/4.3.0-webgl2-debug
